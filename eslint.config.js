@@ -6,7 +6,7 @@ export default tseslint.config(
     ignores: ["dist/**", "node_modules/**"],
   },
   {
-    files: ["src/**/*.ts"],
+    files: ["src/**/*.ts", "tests/**/*.ts"],
     extends: [eslint.configs.recommended, ...tseslint.configs.recommended],
   },
 );
