@@ -37,5 +37,3 @@ type SimpleToken = TokenBase & {
 };
 
 export type Token = NumberToken | SimpleToken;
-
-export type TokenType = Token["type"];
