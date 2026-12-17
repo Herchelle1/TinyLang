@@ -86,10 +86,7 @@ export function tokenize(source: string): Token[] {
 
     // Recognize identifiers and the "let" keyword.
     if (isIdentifierStart(char)) {
-      while (
-        index < source.length &&
-        isIdentifierPart(source[index]!)
-      ) {
+      while (index < source.length && isIdentifierPart(source[index]!)) {
         advance();
       }
 
